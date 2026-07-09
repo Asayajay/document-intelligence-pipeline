@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fomc1956-1",
+    "doc_id": "fomc_1956-08-21",
+    "question": "According to this FOMC document, what caused the decline in nonfarm employment in July 1956?",
+    "expected_answer": "The direct effects of the steel strike.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "fomc1956-2",
+    "doc_id": "fomc_1956-08-21",
+    "question": "Did retail sales for July 1956 rise or fall compared to a year earlier, and by about how much?",
+    "expected_answer": "Retail sales rose, up about 3 percent from a year ago.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "fomc1956-3",
+    "doc_id": "fomc_1956-08-21",
+    "question": "Summarize the overall economic picture in this document across labor markets, agriculture, and consumer spending in mid-1956.",
+    "expected_answer": "Labor markets stayed strong despite a steel-strike-related dip in nonfarm employment; farm output was roughly flat with livestock up and crops down moderately; and consumer spending was solid, with retail sales up about 3% year over year despite softer durable goods sales.",
+    "answer_type": "synthesis"
+  },
+  {
+    "id": "fomc1958-1",
+    "doc_id": "fomc_1958-05-27",
+    "question": "According to this May 1958 FOMC document, what percentage of capacity had steel mill operations risen to in the latest week?",
+    "expected_answer": "61 percent of capacity.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "fomc1958-2",
+    "doc_id": "fomc_1958-05-27",
+    "question": "What did this document say about inventory liquidation in key material markets like steel, copper, and lumber?",
+    "expected_answer": "Those markets suggested a lessening, if not a turnabout, in inventory liquidation.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "fomc1958-3",
+    "doc_id": "fomc_1958-05-27",
+    "question": "What specific numerical discount rate did the FOMC set at this meeting?",
+    "expected_answer": "Not stated. This document discusses the discount rate as an unresolved, debated question (members disagreed on whether/when to change it) but does not report a specific new discount rate figure being set at this meeting.",
+    "answer_type": "unanswerable"
+  },
+  {
+    "id": "fomc1940-1",
+    "doc_id": "fomc_1940-09-27",
+    "question": "What aggregate dollar limit did the resolution authorize for outright purchases of securities for the System account?",
+    "expected_answer": "$200,000,000 of purchases (and a like amount of sales or redemptions), with total account holdings not to change by more than $100,000,000.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "fomc1940-2",
+    "doc_id": "fomc_1940-09-27",
+    "question": "How did Mr. Draper vote on the resolution, and who voted in favor?",
+    "expected_answer": "Mr. Draper voted no. Messrs. Harrison, Szymczak, Davis, and Sinclair voted aye.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "ibm10k-1",
+    "doc_id": "ibm_10k_2024",
+    "question": "What was IBM's total revenue for fiscal year 2024, and how did it compare to 2023?",
+    "expected_answer": "$62,753 million in 2024, up from $61,860 million in 2023.",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "ibm10k-2",
+    "doc_id": "ibm_10k_2024",
+    "question": "What was IBM's net income in 2024 compared to 2023 and 2022?",
+    "expected_answer": "$6,023 million in 2024, down from $7,502 million in 2023; both were well above $1,639 million in 2022.",
+    "answer_type": "synthesis"
+  },
+  {
+    "id": "ibm10k-3",
+    "doc_id": "ibm_10k_2024",
+    "question": "What was IBM's total revenue for fiscal year 2025 according to this filing?",
+    "expected_answer": "Not stated. This is IBM's FY2024 10-K, covering fiscal years 2024, 2023, and 2022 only -- it does not contain FY2025 figures.",
+    "answer_type": "unanswerable"
+  },
+  {
+    "id": "rpc10q-1",
+    "doc_id": "rpc_10q_2025q3",
+    "question": "What were RPC Inc's total revenues for the three months ended September 30, 2025?",
+    "expected_answer": "$447,103 thousand (about $447.1 million).",
+    "answer_type": "extractive"
+  },
+  {
+    "id": "rpc10q-2",
+    "doc_id": "rpc_10q_2025q3",
+    "question": "How did RPC's net income for the three months ended September 30, 2025 compare to the same period in 2024?",
+    "expected_answer": "Net income was $12,963 thousand in Q3 2025, down from $18,796 thousand in Q3 2024, even though revenue was higher in 2025.",
+    "answer_type": "synthesis"
+  },
+  {
+    "id": "rpc10q-3",
+    "doc_id": "rpc_10q_2025q3",
+    "question": "What was RPC's diluted earnings per share for the three months ended September 30, 2025?",
+    "expected_answer": "$0.06 per share.",
+    "answer_type": "extractive"
+  }
+]

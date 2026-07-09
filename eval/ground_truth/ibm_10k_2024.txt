@@ -1,0 +1,6 @@
+Consolidated Income Statement (USD $ in millions), from IBM's FY2024 Form 10-K (XBRL-rendered financial statement page, appended as the last page of the PDF):
+
+Revenue: $62,753 (2024), $61,860 (2023), $60,530 (2022)
+Gross profit: $35,551 (2024), $34,300 (2023), $32,687 (2022)
+Income from continuing operations: $6,015 (2024), $7,514 (2023), $1,783 (2022)
+Net income: $6,023 (2024), $7,502 (2023), $1,639 (2022)
