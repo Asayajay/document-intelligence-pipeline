@@ -1,0 +1,57 @@
+# Tunable parameters for the document intelligence pipeline.
+
+ocr:
+  lang: eng
+  psm: 3          # tesseract page segmentation mode: 3 = fully automatic
+  oem: 3          # OCR engine mode: 3 = default (LSTM)
+  render_dpi: 300 # DPI used when rasterizing scanned PDF pages before OCR
+
+preprocessing:
+  deskew: true
+  denoise: true
+  binarize: true
+  contrast_normalize: true
+
+layout:
+  header_font_size_ratio: 1.15   # a block is a "header" if its font size exceeds
+                                  # the page's median body font size by this ratio
+  column_gap_fraction: 0.08      # min horizontal gap (as fraction of page width)
+                                  # between blocks to treat them as separate columns
+
+chunking:
+  max_chunk_tokens: 250
+  chunk_overlap_tokens: 40
+
+embedding:
+  model: all-MiniLM-L6-v2
+
+vectorstore:
+  persist_dir: .chroma
+  collection: documents
+
+retrieval:
+  top_k: 4
+
+generation:
+  model: claude-haiku-4-5
+  allowed_models:
+    - claude-haiku-4-5
+    - claude-sonnet-5
+  max_tokens: 700
+
+pricing_usd_per_million_tokens:
+  claude-haiku-4-5:
+    input: 1.00
+    output: 5.00
+  claude-sonnet-5:
+    input: 2.00
+    output: 10.00
+
+# Rough average tokens per generation call, used only for the pre-flight
+# batch-eval cost estimate. Actual cost is logged per real query.
+estimate:
+  avg_input_tokens_per_query: 1200
+  avg_output_tokens_per_query: 250
+
+batch_eval:
+  hard_cap_queries: 50
