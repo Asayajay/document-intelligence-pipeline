@@ -7,9 +7,11 @@ from functools import lru_cache
 from pathlib import Path
 
 import yaml
+from dotenv import load_dotenv
 from pydantic import BaseModel
 
 CONFIG_PATH = Path(__file__).resolve().parent.parent / "config.yaml"
+load_dotenv(CONFIG_PATH.parent / ".env")
 
 
 class OCRConfig(BaseModel):
