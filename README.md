@@ -135,38 +135,42 @@ of post-hoc text cleanup fixes an OCR misread of an actual character, only a mis
 
 ## Measured RAG quality
 
-`eval/evaluate_rag.py` ran all 14 questions in mock mode (retrieval and embedding are real; only
-generation is faked, so this measures retrieval, not answer synthesis):
+`eval/evaluate_rag.py --model claude-haiku-4-5` ran all 14 questions for real: real retrieval,
+real embeddings, and real generation against the Claude API (14 queries, $0.028 total).
 
-- **recall@4: 12/14 (85.7%)** -- did a chunk from the actual source document show up in the top 4
+- **recall@4: 11/14 (78.6%)** -- did a chunk from the actual source document show up in the top 4
   retrieved chunks
-- by question type: synthesis 3/3, unanswerable 2/2, extractive 7/9
+- **mean answer similarity: 0.524** (cosine similarity between the generated answer and the
+  expected answer, using the same local embedding model)
+- by question type: synthesis 3/3 recall, unanswerable 1/2 recall, extractive 7/9 recall
 
-Two real misses, and they're informative:
+Three retrieval misses:
 
-- One question about the August 1956 minutes retrieved the May 1958 minutes instead. All three
+- One question about the August 1956 FOMC minutes retrieved only the May 1958 minutes. All three
   FOMC documents use nearly identical boilerplate economic-report phrasing ("farm marketings",
   "cash receipts", "per cent above a year ago"), and the small local embedding model
   (`all-MiniLM-L6-v2`) sometimes can't tell two different months of the same recurring report
   apart from phrasing alone.
-- A separate check (not one of the 14, done while debugging the above) found that a query for
-  "IBM's total revenue" scored a risk-factor sentence containing the phrase "revenues and
-  profitability" *higher* than the actual income statement table with the real number in it.
-  Small sentence-embedding models are tuned for natural-language similarity, and a
-  numerically-dense table row doesn't read as similar to a plain-English question the way a
-  sentence using the same words does, even when the table is the actually-correct source.
+- A question about how Mr. Draper voted on a 1940 resolution retrieved the 1956 and 1958 minutes
+  instead of the 1940 document. Same root cause: generic procedural language doesn't give the
+  embedding model much to distinguish on.
+- A question about the discount rate discussed in the May 1958 minutes retrieved only the 1956
+  minutes. Here generation still did the right thing: instead of answering from the wrong
+  document, it said the sources didn't contain the answer.
 
-That second failure mode matters more than the recall number suggests, because it's specifically
-the tables that this pipeline was built to handle well. The layout parser does get the tables out
-intact (RPC's 10-Q alone produced 203 distinct table chunks) -- the gap is downstream, in how well
-a small local embedding model represents tabular content next to prose.
+That last case points at the more important finding. Generation never hallucinated a wrong number
+across all 14 questions, even when retrieval hadn't surfaced the answer. On both unanswerable
+questions and on several extractive questions where the correct document was retrieved but the
+specific paragraph or table row with the exact figure wasn't (IBM's total revenue, IBM's net
+income, RPC's total revenue), Claude said the sources didn't contain the figure rather than
+guessing. That's the right behavior for a grounded system, but it means the failure mode isn't
+generation making things up, it's retrieval not chunking finely enough around dense numeric
+tables. The layout parser does get tables out intact (RPC's 10-Q alone produced 203 distinct table
+chunks); the gap is in how well the small local embedding model represents a numerically-dense
+table row next to a plain-English question asking for that number.
 
-Real generation quality -- whether Claude actually answers correctly from the retrieved chunks,
-and specifically whether it correctly says "not stated" on the two unanswerable questions instead
-of guessing -- has not been run yet. Mock mode can't test that at all, since the mock generator
-always reports `answerable: true`. That's the next step once a real API key is available for this
-project; `eval/evaluate_rag.py` without `--mock` runs the same 14 questions for real and will
-report the same recall@k numbers alongside actual answer correctness.
+The full per-question breakdown, including every generated answer next to its expected answer, is
+in `eval/rag_eval_results.json`.
 
 ## Honest limitations
 

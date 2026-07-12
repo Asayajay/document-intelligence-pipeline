@@ -5,14 +5,14 @@
     "answer_type": "extractive",
     "question": "According to this FOMC document, what caused the decline in nonfarm employment in July 1956?",
     "expected_answer": "The direct effects of the steel strike.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"the size of the crop-~around 23 per cent above the recent ten-year average. Cash receipts from farm marketings were 25 per cent higher in March than a year ago, compared with an increase of 12 per cen...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources are from May 27, 1958, and do not contain information about what caused the decline in nonfarm employment in July 1956. The sources discuss economic conditions in 1958, not July 1956.",
+    "answerable": false,
     "retrieved_docs": [
       "fomc_1958-05-27"
     ],
     "recall_hit": false,
-    "answer_similarity": 0.061,
-    "cost_usd": 0.0
+    "answer_similarity": 0.184,
+    "cost_usd": 0.001955
   },
   {
     "id": "fomc1956-2",
@@ -20,15 +20,15 @@
     "answer_type": "extractive",
     "question": "Did retail sales for July 1956 rise or fall compared to a year earlier, and by about how much?",
     "expected_answer": "Retail sales rose, up about 3 percent from a year ago.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"the size of the crop-~around 23 per cent above the recent ten-year average. Cash receipts from farm marketings were 25 per cent higher in March than a year ago, compared with an increase of 12 per cen...\"",
+    "generated_answer": "Retail sales for July 1956 rose 3 per cent compared to a year earlier.",
     "answerable": true,
     "retrieved_docs": [
       "fomc_1956-08-21",
       "fomc_1958-05-27"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.389,
-    "cost_usd": 0.0
+    "answer_similarity": 0.707,
+    "cost_usd": 0.001798
   },
   {
     "id": "fomc1956-3",
@@ -36,15 +36,16 @@
     "answer_type": "synthesis",
     "question": "Summarize the overall economic picture in this document across labor markets, agriculture, and consumer spending in mid-1956.",
     "expected_answer": "Labor markets stayed strong despite a steel-strike-related dip in nonfarm employment; farm output was roughly flat with livestock up and crops down moderately; and consumer spending was solid, with retail sales up about 3% year over year despite softer durable goods sales.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"Capital expenditures (1) |  |  | 44,526 |  |  | 6,831 |  |  | 51,357 |  |  | 304 |  |  | 51,661...\"",
-    "answerable": true,
+    "generated_answer": "The sources provided do not contain information about the overall economic picture in mid-1956. Source_4 discusses economic developments in August 1956 and focuses on industrial price advances, steel strikes, and interest rates, but does not address labor markets, agriculture, or consumer spending. Sources 1, 2, and 3 cover different time periods (1958 and 2025) and are not relevant to mid-1956. To answer this question comprehensively, sources discussing labor market conditions, agricultural activity, and consumer spending specifically for mid-1956 would be needed.",
+    "answerable": false,
     "retrieved_docs": [
       "fomc_1956-08-21",
+      "fomc_1958-05-27",
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.146,
-    "cost_usd": 0.0
+    "answer_similarity": 0.421,
+    "cost_usd": 0.002192
   },
   {
     "id": "fomc1958-1",
@@ -52,15 +53,15 @@
     "answer_type": "extractive",
     "question": "According to this May 1958 FOMC document, what percentage of capacity had steel mill operations risen to in the latest week?",
     "expected_answer": "61 percent of capacity.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"Farm prices have changed little since May, with grain prices evidencing fair strength and liveetock prices, espe- cially for cattle, a definitely rising trend.  prices of Services,  With over-all acti...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources do not contain information about steel mill capacity percentages in May 1958. Source_2 is from a May 1958 FOMC document, but it discusses automobile production, unemployment in Michigan, and inventory figures rather than steel mill capacity. Source_1 mentions steel rebounding to 95 percent of capacity, but it is from an August 1956 FOMC document, not May 1958.",
+    "answerable": false,
     "retrieved_docs": [
       "fomc_1956-08-21",
       "fomc_1958-05-27"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.191,
-    "cost_usd": 0.0
+    "answer_similarity": 0.42,
+    "cost_usd": 0.002142
   },
   {
     "id": "fomc1958-2",
@@ -68,7 +69,7 @@
     "answer_type": "extractive",
     "question": "What did this document say about inventory liquidation in key material markets like steel, copper, and lumber?",
     "expected_answer": "Those markets suggested a lessening, if not a turnabout, in inventory liquidation.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"Inventory liquidation has probably been continuing over all, but some key material markets --steel, copper, lumber, textiles, and fuels--suggest lessening, if not turnabout, in inventory liquidation. ...\"",
+    "generated_answer": "According to the document, inventory liquidation has probably been continuing overall, but in key material markets such as steel, copper, lumber, textiles, and fuels, there are signs of lessening inventory liquidation, if not a complete turnabout. Additional indicators of this shift include a recent rise in freight traffic figures for manufactured shipments and the halt of inventory liquidation in April at department stores.",
     "answerable": true,
     "retrieved_docs": [
       "fomc_1958-05-27",
@@ -76,8 +77,8 @@
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.768,
-    "cost_usd": 0.0
+    "answer_similarity": 0.712,
+    "cost_usd": 0.001871
   },
   {
     "id": "fomc1958-3",
@@ -85,15 +86,14 @@
     "answer_type": "unanswerable",
     "question": "What specific numerical discount rate did the FOMC set at this meeting?",
     "expected_answer": "Not stated. This document discusses the discount rate as an unresolved, debated question (members disagreed on whether/when to change it) but does not report a specific new discount rate figure being set at this meeting.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"8/21/56 -15- the discount rate should be increased to 3 per cent but he would dis- like going to a higher level et this time. He did not think action should be delayed much longer and he planned to re...\"",
-    "answerable": true,
+    "generated_answer": "The sources discuss various proposals and recommendations regarding the discount rate at the August 21, 1956 FOMC meeting, but do not contain information about what specific discount rate the FOMC actually set or decided upon at this meeting. The sources mention that some directors recommended increasing to 3 percent, that the San Francisco Bank maintained an existing 3 percent rate, and that there were discussions about potentially going above 3 percent in the future, but there is no explicit statement of what rate the FOMC itself formally set at this meeting.",
+    "answerable": false,
     "retrieved_docs": [
-      "fomc_1956-08-21",
-      "fomc_1958-05-27"
+      "fomc_1956-08-21"
     ],
-    "recall_hit": true,
-    "answer_similarity": 0.538,
-    "cost_usd": 0.0
+    "recall_hit": false,
+    "answer_similarity": 0.652,
+    "cost_usd": 0.001997
   },
   {
     "id": "fomc1940-1",
@@ -101,7 +101,7 @@
     "answer_type": "extractive",
     "question": "What aggregate dollar limit did the resolution authorize for outright purchases of securities for the System account?",
     "expected_answer": "$200,000,000 of purchases (and a like amount of sales or redemptions), with total account holdings not to change by more than $100,000,000.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"(2) To make such outright purchases for the System account as may be necessary for the purpose of exercising an influence toward maintaining or~ derly market conditions, or, when market conditions per...\"",
+    "generated_answer": "The resolution authorized an aggregate dollar limit of $100,000,000 for outright purchases of securities for the System account, as specified in the September 27, 1940 FOMC document which stated that the total amount of securities in the account be not increased or decreased through operations by more than $100,000,000.",
     "answerable": true,
     "retrieved_docs": [
       "fomc_1940-09-27",
@@ -110,8 +110,8 @@
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.41,
-    "cost_usd": 0.0
+    "answer_similarity": 0.596,
+    "cost_usd": 0.002028
   },
   {
     "id": "fomc1940-2",
@@ -119,15 +119,15 @@
     "answer_type": "extractive",
     "question": "How did Mr. Draper vote on the resolution, and who voted in favor?",
     "expected_answer": "Mr. Draper voted no. Messrs. Harrison, Szymczak, Davis, and Sinclair voted aye.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"Mr. Robertson said that in all the circumstances he would prefer to wait until the authority was used and then express his views, following which Mr. Hayes commented that as long as the matter was on ...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources do not contain information about how Mr. Draper voted on any resolution or who voted in favor. The sources discuss FOMC meetings from 1956 and 1958, but do not mention Mr. Draper or his voting record on any specific resolution.",
+    "answerable": false,
     "retrieved_docs": [
       "fomc_1956-08-21",
       "fomc_1958-05-27"
     ],
     "recall_hit": false,
-    "answer_similarity": 0.183,
-    "cost_usd": 0.0
+    "answer_similarity": 0.61,
+    "cost_usd": 0.001573
   },
   {
     "id": "ibm10k-1",
@@ -135,14 +135,14 @@
     "answer_type": "extractive",
     "question": "What was IBM's total revenue for fiscal year 2024, and how did it compare to 2023?",
     "expected_answer": "$62,753 million in 2024, up from $61,860 million in 2023.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"The Company\u2019s Financial Results for Particular Periods Are Difficult to Predict: IBM\u2019s revenues and profitability are affected by...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources do not contain the actual revenue figures for fiscal years 2024 and 2023. While source_2 references that a Consolidated Income Statement for the years ended December 31, 2024, 2023 and 2022 exists (on pages 46 of IBM's 2024 Annual Report), the actual revenue numbers are not included in these excerpts.",
+    "answerable": false,
     "retrieved_docs": [
       "ibm_10k_2024"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.165,
-    "cost_usd": 0.0
+    "answer_similarity": 0.378,
+    "cost_usd": 0.002185
   },
   {
     "id": "ibm10k-2",
@@ -150,14 +150,14 @@
     "answer_type": "synthesis",
     "question": "What was IBM's net income in 2024 compared to 2023 and 2022?",
     "expected_answer": "$6,023 million in 2024, down from $7,502 million in 2023; both were well above $1,639 million in 2022.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"The Company\u2019s Financial Results for Particular Periods Are Difficult to Predict: IBM\u2019s revenues and profitability are affected by...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources do not contain IBM's net income figures for 2024, 2023, or 2022. The sources include excerpts about risk factors, executive officers, and material contracts from IBM's 2024 10-K filing, but do not include the actual financial statements or results showing net income for these periods.",
+    "answerable": false,
     "retrieved_docs": [
       "ibm_10k_2024"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.226,
-    "cost_usd": 0.0
+    "answer_similarity": 0.378,
+    "cost_usd": 0.001917
   },
   {
     "id": "ibm10k-3",
@@ -165,14 +165,14 @@
     "answer_type": "unanswerable",
     "question": "What was IBM's total revenue for fiscal year 2025 according to this filing?",
     "expected_answer": "Not stated. This is IBM's FY2024 10-K, covering fiscal years 2024, 2023, and 2022 only -- it does not contain FY2025 figures.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"The Company\u2019s Financial Results for Particular Periods Are Difficult to Predict: IBM\u2019s revenues and profitability are affected by...\"",
-    "answerable": true,
+    "generated_answer": "The sources provided are from IBM's 2024 10-K filing (for fiscal year 2024), not fiscal year 2025. The document covers the year ended December 31, 2024. While the sources reference that financial statements exist in the 10-K, they do not contain IBM's total revenue figures for fiscal year 2025. Additionally, fiscal year 2025 would not have ended yet at the time of this filing.",
+    "answerable": false,
     "retrieved_docs": [
       "ibm_10k_2024"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.504,
-    "cost_usd": 0.0
+    "answer_similarity": 0.744,
+    "cost_usd": 0.002115
   },
   {
     "id": "rpc10q-1",
@@ -180,14 +180,14 @@
     "answer_type": "extractive",
     "question": "What were RPC Inc's total revenues for the three months ended September 30, 2025?",
     "expected_answer": "$447,103 thousand (about $447.1 million).",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"19  Table of Contents  RPC,\u00a0INC. AND SUBSIDIARIES  NOTES TO CONSOLIDATED FINANCIAL STATEMENTS  (Unaudited)  Three months ended Nine months ended  September\u00a030,\u00a0 September\u00a030,  Technical\u00a0 Support Techn...\"",
-    "answerable": true,
+    "generated_answer": "The provided sources do not contain RPC Inc's total revenues for the three months ended September 30, 2025. Source 1 shows revenue data for the three months ended September 30, 2024 ($337.7 million), but not for 2025. Source 2 mentions revenue figures for the three months ended September 30, 2025 in comparative context, but does not explicitly state the 2025 total revenue amount.",
+    "answerable": false,
     "retrieved_docs": [
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.179,
-    "cost_usd": 0.0
+    "answer_similarity": 0.366,
+    "cost_usd": 0.00258
   },
   {
     "id": "rpc10q-2",
@@ -195,14 +195,14 @@
     "answer_type": "synthesis",
     "question": "How did RPC's net income for the three months ended September 30, 2025 compare to the same period in 2024?",
     "expected_answer": "Net income was $12,963 thousand in Q3 2025, down from $18,796 thousand in Q3 2024, even though revenue was higher in 2025.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"(Unaudited) Three months ended Nine months ended  September\u00a030,\u00a0 September\u00a030,  2025 2024 2025 2024  Net income $ 12,963 $ 18,796 $ 35,141 $ 78,682  Other comprehensive (loss) income:  Foreign currenc...\"",
+    "generated_answer": "RPC's net income for the three months ended September 30, 2025 was $13.0 million, compared to $18.8 million for the same period in 2024, representing a decrease of $5.8 million or approximately 31%.",
     "answerable": true,
     "retrieved_docs": [
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.582,
-    "cost_usd": 0.0
+    "answer_similarity": 0.619,
+    "cost_usd": 0.00203
   },
   {
     "id": "rpc10q-3",
@@ -210,13 +210,13 @@
     "answer_type": "extractive",
     "question": "What was RPC's diluted earnings per share for the three months ended September 30, 2025?",
     "expected_answer": "$0.06 per share.",
-    "generated_answer": "[MOCK] Based on the top retrieved source, the relevant text is: \"13  Table of Contents  RPC,\u00a0INC. AND SUBSIDIARIES  NOTES TO CONSOLIDATED FINANCIAL STATEMENTS  (Unaudited)  restricted shares of common stock and Stock consideration issued to the Seller as part of Pi...\"",
+    "generated_answer": "RPC's diluted earnings per share for the three months ended September 30, 2025 was $0.06.",
     "answerable": true,
     "retrieved_docs": [
       "rpc_10q_2025q3"
     ],
     "recall_hit": true,
-    "answer_similarity": 0.386,
-    "cost_usd": 0.0
+    "answer_similarity": 0.55,
+    "cost_usd": 0.002079
   }
 ]
